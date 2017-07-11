@@ -23,3 +23,5 @@ API OpenSID akan dikembangkan mengikuti ketentuan berikut:
 4. Mendukung penampilan semua data OpenSID yang boleh ditampilkan kepada publik.
 5. Mendukung interaksi warga dengan Pemerintah Desa melalui Layanan Mandiri.
 6. Mengikuti proses penerbitan versi yang sistematis dan yang umum berlaku bagi API, supaya developer yang menggunakan API OpenSID mempunyai kepastian fungsi yang berlaku dan fungsi yang akan di-_deprecate_.
+
+Panduan API OpenSID ada di [[API OpenSID]].
