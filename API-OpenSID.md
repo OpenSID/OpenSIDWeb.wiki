@@ -1,0 +1,1 @@
+[Halaman ini berisi petunjuk penggunaan API OpenSID, termasuk rincian setiap fungsi]
